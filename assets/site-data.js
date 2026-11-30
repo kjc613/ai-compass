@@ -3232,8 +3232,78 @@ window.SITE_DATA = {
     }
   ],
   "newsData": {
-    "updatedAt": "2026-11-29T03:22:49.761Z",
+    "updatedAt": "2026-11-30T03:50:41.546Z",
     "items": [
+      {
+        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-11-29T21:54:57.000Z",
+        "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+      },
+      {
+        "title": "Jensen Huang scheduled to testify before Congress this week",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+        "source": "The Verge AI",
+        "publishedAt": "2026-11-29T21:43:48.000Z",
+        "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning f"
+      },
+      {
+        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-11-29T21:29:31.000Z",
+        "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+      },
+      {
+        "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+        "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+        "source": "The Decoder",
+        "publishedAt": "2026-11-29T19:04:31.000Z",
+        "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published "
+      },
+      {
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-11-29T15:36:00.000Z",
+        "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+      },
+      {
+        "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+        "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+        "source": "The Decoder",
+        "publishedAt": "2026-11-29T14:00:22.000Z",
+        "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-"
+      },
+      {
+        "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+        "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+        "source": "The Decoder",
+        "publishedAt": "2026-11-29T12:37:38.000Z",
+        "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, a"
+      },
+      {
+        "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+        "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+        "source": "The Decoder",
+        "publishedAt": "2026-11-29T11:12:57.000Z",
+        "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spendi"
+      },
+      {
+        "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+        "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+        "source": "The Decoder",
+        "publishedAt": "2026-11-29T10:14:12.000Z",
+        "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymo"
+      },
+      {
+        "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+        "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+        "source": "The Decoder",
+        "publishedAt": "2026-11-29T09:35:23.000Z",
+        "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but "
+      },
       {
         "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
         "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
@@ -3289,48 +3359,6 @@ window.SITE_DATA = {
         "source": "The Decoder",
         "publishedAt": "2026-11-28T11:12:30.000Z",
         "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders li"
-      },
-      {
-        "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-        "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-28T10:48:18.000Z",
-        "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and "
-      },
-      {
-        "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-        "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-27T19:38:37.000Z",
-        "summary": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit fro"
-      },
-      {
-        "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
-        "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-27T18:27:02.000Z",
-        "summary": "Two Chinese companies installed Nvidia's powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation. A ser"
-      },
-      {
-        "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
-        "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-27T16:58:56.000Z",
-        "summary": "Yann LeCun is pushing forward with his alternative to language models through his startup AMI Labs. The JEPA architecture aims to give machines an internal worl"
-      },
-      {
-        "title": "Hackers breached the US Air Force's flagship Cloud One platform, report says",
-        "url": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-27T16:06:43.000Z",
-        "summary": "Hackers breached the US Air Force's flagship cloud platform. The article Hackers breached the US Air Force's flagship Cloud One platform, report says appeared f"
-      },
-      {
-        "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
-        "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-27T16:05:23.000Z",
-        "summary": "OpenAI's data agent in ChatGPT Work still isn't accurate enough. Under the codename \"Athena,\" the company is building a semantic layer that gives agents standar"
       },
       {
         "title": "Android’s DIY widgets are a bit of vibe-coding fun",
@@ -3543,39 +3571,11 @@ window.SITE_DATA = {
         "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company."
       },
       {
-        "title": "Even the best AI agents struggle with everyday life",
-        "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-11-24T21:33:29.000Z",
-        "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safel"
-      },
-      {
-        "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-        "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-11-24T21:32:38.000Z",
-        "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent."
-      },
-      {
-        "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-        "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-11-24T21:19:52.000Z",
-        "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data."
-      },
-      {
         "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
         "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
         "source": "The Verge AI",
         "publishedAt": "2026-11-24T20:02:03.000Z",
         "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative t"
-      },
-      {
-        "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-        "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-        "source": "The Verge AI",
-        "publishedAt": "2026-11-24T18:15:00.000Z",
-        "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood seque"
       },
       {
         "title": "How Gemini is changing the game for Golden State's organization and fans.",
