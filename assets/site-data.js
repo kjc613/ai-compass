@@ -3232,8 +3232,155 @@ window.SITE_DATA = {
     }
   ],
   "newsData": {
-    "updatedAt": "2026-12-04T11:21:17.744Z",
+    "updatedAt": "2026-12-05T03:57:50.546Z",
     "items": [
+      {
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-05T01:29:08.000Z",
+        "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+      },
+      {
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-05T00:14:47.000Z",
+        "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be impro"
+      },
+      {
+        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-04T22:07:35.000Z",
+        "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+      },
+      {
+        "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-04T21:02:42.000Z",
+        "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+      },
+      {
+        "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+        "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-04T19:11:44.000Z",
+        "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billion"
+      },
+      {
+        "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+        "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-04T18:52:15.000Z",
+        "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+      },
+      {
+        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+        "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-04T18:45:03.000Z",
+        "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Comm"
+      },
+      {
+        "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+        "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-04T17:56:52.000Z",
+        "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two mode"
+      },
+      {
+        "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+        "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-04T17:12:56.000Z",
+        "summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come "
+      },
+      {
+        "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+        "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-04T17:01:32.000Z",
+        "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, "
+      },
+      {
+        "title": "Expanding AI access for California’s public servants",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+      },
+      {
+        "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+        "url": "https://aws.amazon.com/quick/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-04T15:47:36.000Z",
+        "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage d"
+      },
+      {
+        "title": "Ash: a leading Physical AI model built for the edge",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-04T15:30:06.000Z",
+        "summary": ""
+      },
+      {
+        "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+        "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-04T15:18:53.000Z",
+        "summary": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity"
+      },
+      {
+        "title": "DoorDash systems were hacked using ‘automated AI tools’",
+        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-04T13:57:34.000Z",
+        "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the"
+      },
+      {
+        "title": "The biggest obstacle to runaway AI is paying for compute",
+        "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-04T13:00:00.000Z",
+        "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+      },
+      {
+        "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+        "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-04T12:21:26.000Z",
+        "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected "
+      },
+      {
+        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+        "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-04T12:00:00.000Z",
+        "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake ca"
+      },
+      {
+        "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+        "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-04T11:38:39.000Z",
+        "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat "
+      },
+      {
+        "title": "Confidential Anthropic and  OpenAI research prompted the call to move to post-quantum cryptography",
+        "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-04T11:27:36.000Z",
+        "summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten ex"
+      },
+      {
+        "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+        "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-04T11:23:35.000Z",
+        "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch"
+      },
       {
         "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
         "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
@@ -3261,6 +3408,13 @@ window.SITE_DATA = {
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-04T00:14:12.000Z",
         "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecutio"
+      },
+      {
+        "title": "Sierra completes 3 months of work in 2 days with Codex",
+        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-04T00:00:00.000Z",
+        "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
       },
       {
         "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -3291,13 +3445,6 @@ window.SITE_DATA = {
         "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
       },
       {
-        "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-        "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-03T20:52:29.000Z",
-        "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weak"
-      },
-      {
         "title": "OpenAI slapped with a human rights complaint over its climate pollution",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
         "source": "The Verge AI",
@@ -3312,25 +3459,11 @@ window.SITE_DATA = {
         "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
       },
       {
-        "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-        "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-03T19:53:21.000Z",
-        "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation an"
-      },
-      {
         "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
         "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-03T19:52:11.000Z",
         "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
-      },
-      {
-        "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-        "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-03T19:21:05.000Z",
-        "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates"
       },
       {
         "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -3417,46 +3550,11 @@ window.SITE_DATA = {
         "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
       },
       {
-        "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-        "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-03T15:16:24.000Z",
-        "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance"
-      },
-      {
-        "title": "The head of Zocdoc is preparing for a world without websites",
-        "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-03T15:00:00.000Z",
-        "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago,"
-      },
-      {
-        "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
-        "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-03T14:21:39.000Z",
-        "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is n"
-      },
-      {
         "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
         "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-03T14:20:33.000Z",
         "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
-      },
-      {
-        "title": "Leading AI models are becoming increasingly difficult to monitor",
-        "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-03T14:15:24.000Z",
-        "summary": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation "
-      },
-      {
-        "title": "Mistral AI applies language model architecture to vehicle crash physics",
-        "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-03T14:00:08.000Z",
-        "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of h"
       },
       {
         "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -3494,20 +3592,6 @@ window.SITE_DATA = {
         "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and whe"
       },
       {
-        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-03T10:28:30.000Z",
-        "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌gui"
-      },
-      {
-        "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
-        "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-03T10:02:11.000Z",
-        "summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math un"
-      },
-      {
         "title": "Pillsbury is rethinking access to its collective legal knowledge",
         "url": "https://openai.com/business/customer-stories/pillsbury",
         "source": "OpenAI News",
@@ -3536,13 +3620,6 @@ window.SITE_DATA = {
         "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
       },
       {
-        "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-        "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-02T20:37:49.000Z",
-        "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is s"
-      },
-      {
         "title": "The demand for frontier intelligence",
         "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
         "source": "OpenAI News",
@@ -3557,39 +3634,11 @@ window.SITE_DATA = {
         "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
       },
       {
-        "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-        "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-02T19:43:05.000Z",
-        "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds,"
-      },
-      {
         "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
         "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-02T19:29:16.000Z",
         "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
-      },
-      {
-        "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-        "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-02T17:02:00.000Z",
-        "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-        "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-02T16:55:23.000Z",
-        "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
-      },
-      {
-        "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-        "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-02T16:00:00.000Z",
-        "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
       },
       {
         "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
@@ -3599,60 +3648,11 @@ window.SITE_DATA = {
         "summary": ""
       },
       {
-        "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-        "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-02T14:35:00.000Z",
-        "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
-      },
-      {
-        "title": "AWS is making Anthropic Claude available on-premises for the first time",
-        "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-02T14:00:00.000Z",
-        "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
-      },
-      {
-        "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-        "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-02T13:01:50.000Z",
-        "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
-      },
-      {
         "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
         "url": "https://events.zoom.us/ev/AqmqJ5Zxa0AKiQhJs-jfsIq9X0DJA6AxD5DhHVPJLOVa-_B8fcmj~AjLpielSfm85YMuUADsO0lzYGk8xbmkErHeNGR3_KcrJCXkN30wJ6RXVaewO6iqoySqhxqU_GqwERHBDT4wGLZ_fTQ",
         "source": "MIT Technology Review",
         "publishedAt": "2026-12-02T10:00:00.000Z",
         "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join"
-      },
-      {
-        "title": "Joint statement on transition to post-quantum cryptography",
-        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-02T08:00:00.000Z",
-        "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards"
-      },
-      {
-        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-02T01:05:00.000Z",
-        "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
-      },
-      {
-        "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-        "url": "https://openai.com/business/customer-stories/godaddy",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-02T00:00:00.000Z",
-        "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development"
-      },
-      {
-        "title": "Momentic builds software tests that adapt as products change",
-        "url": "https://openai.com/business/customer-stories/momentic",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
       }
     ]
   }
