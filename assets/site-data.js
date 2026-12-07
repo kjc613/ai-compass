@@ -3232,8 +3232,99 @@ window.SITE_DATA = {
     }
   ],
   "newsData": {
-    "updatedAt": "2026-12-06T03:36:33.729Z",
+    "updatedAt": "2026-12-07T03:53:04.857Z",
     "items": [
+      {
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-06T21:42:49.000Z",
+        "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
+      },
+      {
+        "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-06T21:03:40.000Z",
+        "summary": "This was probably inevitable."
+      },
+      {
+        "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-06T20:29:22.000Z",
+        "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+      },
+      {
+        "title": "Apple could build an App Store for AI agents",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-06T19:11:59.000Z",
+        "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that t"
+      },
+      {
+        "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+        "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-06T17:34:57.000Z",
+        "summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and did"
+      },
+      {
+        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-06T16:32:36.000Z",
+        "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+      },
+      {
+        "title": "YouTube is demonetizing AI music",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-06T16:21:15.000Z",
+        "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to r"
+      },
+      {
+        "title": "Less news coverage pushed Claude users to seek more voting guidance",
+        "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-06T14:01:43.000Z",
+        "summary": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news "
+      },
+      {
+        "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+        "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-06T13:00:23.000Z",
+        "summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on award"
+      },
+      {
+        "title": "Pangram's own CEO says people trust the AI detector more than they should",
+        "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-06T11:44:43.000Z",
+        "summary": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65"
+      },
+      {
+        "title": "AI models may be building Plato's vision of one shared factual world",
+        "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-06T11:10:17.000Z",
+        "summary": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation l"
+      },
+      {
+        "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+        "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-06T09:57:43.000Z",
+        "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in t"
+      },
+      {
+        "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+        "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-06T09:47:05.000Z",
+        "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion pa"
+      },
       {
         "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
@@ -3291,60 +3382,11 @@ window.SITE_DATA = {
         "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened saf"
       },
       {
-        "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-        "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-05T15:36:48.000Z",
-        "summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and de"
-      },
-      {
         "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
         "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
         "source": "The Verge AI",
         "publishedAt": "2026-12-05T15:00:00.000Z",
         "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company buildi"
-      },
-      {
-        "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
-        "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-05T14:01:59.000Z",
-        "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI cop"
-      },
-      {
-        "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
-        "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-05T13:32:45.000Z",
-        "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve"
-      },
-      {
-        "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-        "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-05T13:10:04.000Z",
-        "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on H"
-      },
-      {
-        "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-        "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-05T10:50:03.000Z",
-        "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenA"
-      },
-      {
-        "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-        "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-05T10:29:04.000Z",
-        "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first"
-      },
-      {
-        "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-        "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-05T10:12:38.000Z",
-        "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competit"
       },
       {
         "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -3494,13 +3536,6 @@ window.SITE_DATA = {
         "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
       },
       {
-        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-03T20:22:46.000Z",
-        "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the U"
-      },
-      {
         "title": "The most important indicator in AI hasn’t turned red yet",
         "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
         "source": "TechCrunch AI",
@@ -3520,13 +3555,6 @@ window.SITE_DATA = {
         "source": "Google AI Blog",
         "publishedAt": "2026-12-03T18:00:00.000Z",
         "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
-      },
-      {
-        "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-        "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-03T18:00:00.000Z",
-        "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort po"
       },
       {
         "title": "‘The board did not ask me to leave,’ Jensen Huang says",
@@ -3550,39 +3578,11 @@ window.SITE_DATA = {
         "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid co"
       },
       {
-        "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-        "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-03T16:27:49.000Z",
-        "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million."
-      },
-      {
         "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
         "url": "https://huggingface.co/blog/allenai/molmo3",
         "source": "Hugging Face Blog",
         "publishedAt": "2026-12-03T15:55:32.000Z",
         "summary": ""
-      },
-      {
-        "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-        "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-03T15:48:02.000Z",
-        "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controv"
-      },
-      {
-        "title": "Dew’s new web browser is an Arc alternative with AI agents",
-        "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-03T15:17:42.000Z",
-        "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
-      },
-      {
-        "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-        "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-03T14:20:33.000Z",
-        "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
       },
       {
         "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
