@@ -3232,8 +3232,162 @@ window.SITE_DATA = {
     }
   ],
   "newsData": {
-    "updatedAt": "2026-12-11T11:51:27.712Z",
+    "updatedAt": "2026-12-12T12:01:38.956Z",
     "items": [
+      {
+        "title": "AI fan films have none of their low-budget predecessors’ human charm",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-12T12:00:00.000Z",
+        "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how "
+      },
+      {
+        "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+        "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-12T11:01:38.000Z",
+        "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main "
+      },
+      {
+        "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+        "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-12T00:11:21.000Z",
+        "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+      },
+      {
+        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-11T23:13:05.000Z",
+        "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it w"
+      },
+      {
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-11T20:57:05.000Z",
+        "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+      },
+      {
+        "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+        "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-11T20:45:53.000Z",
+        "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persi"
+      },
+      {
+        "title": "Midjourney is back with a major V9 update to its AI image generator",
+        "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-11T19:43:33.000Z",
+        "summary": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex task"
+      },
+      {
+        "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+        "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-11T19:28:21.000Z",
+        "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things d"
+      },
+      {
+        "title": "Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-11T19:00:00.000Z",
+        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+      },
+      {
+        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-11T19:00:00.000Z",
+        "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. N"
+      },
+      {
+        "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+        "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-11T17:47:29.000Z",
+        "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. In"
+      },
+      {
+        "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+        "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-11T16:19:10.000Z",
+        "summary": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 p"
+      },
+      {
+        "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-11T16:12:47.000Z",
+        "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your acc"
+      },
+      {
+        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-11T16:10:27.000Z",
+        "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+      },
+      {
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-11T16:05:06.000Z",
+        "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances"
+      },
+      {
+        "title": "Jensen Huang had another bad day in Congress",
+        "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-11T15:59:27.000Z",
+        "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
+      },
+      {
+        "title": "The minimalist phones are starting to figure it out",
+        "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-11T15:00:00.000Z",
+        "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and"
+      },
+      {
+        "title": "Easing power grid congestion",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "source": "Google DeepMind Blog",
+        "publishedAt": "2026-12-11T14:59:34.000Z",
+        "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+      },
+      {
+        "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+        "url": "https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289",
+        "source": "MIT Technology Review",
+        "publishedAt": "2026-12-11T13:10:00.000Z",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF"
+      },
+      {
+        "title": "Meta’s Muse Charm is a little too cute",
+        "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-11T13:00:00.000Z",
+        "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's"
+      },
+      {
+        "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+        "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-11T13:00:00.000Z",
+        "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives"
+      },
+      {
+        "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+        "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-11T12:29:30.000Z",
+        "summary": "Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building p"
+      },
       {
         "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
         "url": "https://www.technologyreview.com/2023/04/25/1071933/first-babies-conceived-sperm-injecting-robot-ivf-automation-icsi-overture/?utm_source=the_checkup&utm_medium=email&utm_campaign=the_checkup.unpaid.engagement&utm_content=12-10-26",
@@ -3260,7 +3414,21 @@ window.SITE_DATA = {
         "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-11T00:55:42.000Z",
-        "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+        "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+      },
+      {
+        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before th"
+      },
+      {
+        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "url": "https://huggingface.co/blog/training-swarms-part-2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "summary": ""
       },
       {
         "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
@@ -3361,13 +3529,6 @@ window.SITE_DATA = {
         "summary": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions,"
       },
       {
-        "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-        "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-10T19:01:31.000Z",
-        "summary": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training"
-      },
-      {
         "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
         "url": "https://docs.aws.amazon.com/glue/latest/dg/catalog-auto-discovery.html",
         "source": "AWS Machine Learning Blog",
@@ -3380,13 +3541,6 @@ window.SITE_DATA = {
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-10T18:49:39.000Z",
         "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
-      },
-      {
-        "title": "Cryptography for normies",
-        "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-10T17:37:01.000Z",
-        "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. "
       },
       {
         "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
@@ -3438,13 +3592,6 @@ window.SITE_DATA = {
         "summary": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks"
       },
       {
-        "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
-        "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-10T16:40:59.000Z",
-        "summary": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700"
-      },
-      {
         "title": "Instinct brings its AI agent to Google Messages with RCS support",
         "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
         "source": "TechCrunch AI",
@@ -3487,13 +3634,6 @@ window.SITE_DATA = {
         "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
       },
       {
-        "title": "Meet the man who designed Anthropic’s wild corporate structure",
-        "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-10T15:00:00.000Z",
-        "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term "
-      },
-      {
         "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
         "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
         "source": "TechCrunch AI",
@@ -3508,151 +3648,11 @@ window.SITE_DATA = {
         "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
       },
       {
-        "title": "I wore Google’s trendy new AI glasses for a week",
-        "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-10T14:00:00.000Z",
-        "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a"
-      },
-      {
         "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
         "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
         "source": "Google DeepMind Blog",
         "publishedAt": "2026-12-10T13:59:25.000Z",
         "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
-      },
-      {
-        "title": "The Download: An AI doomsday forecast and the end of gas stations",
-        "url": "https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289",
-        "source": "MIT Technology Review",
-        "publishedAt": "2026-12-10T13:10:00.000Z",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report fore"
-      },
-      {
-        "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-        "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-10T13:00:00.000Z",
-        "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
-      },
-      {
-        "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
-        "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-10T12:46:43.000Z",
-        "summary": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it,"
-      },
-      {
-        "title": "Additional privacy information for Australian users",
-        "url": "https://openai.com/policies/au-privacy-information",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-10T12:00:00.000Z",
-        "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
-      },
-      {
-        "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
-        "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-10T11:58:48.000Z",
-        "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from "
-      },
-      {
-        "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-        "url": "https://www.technologyreview.com/author/niall-firth/",
-        "source": "MIT Technology Review",
-        "publishedAt": "2026-12-10T10:00:00.000Z",
-        "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2"
-      },
-      {
-        "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
-        "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-10T09:27:12.000Z",
-        "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training fro"
-      },
-      {
-        "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-        "source": "Hugging Face Blog",
-        "publishedAt": "2026-12-10T09:18:08.000Z",
-        "summary": ""
-      },
-      {
-        "title": "Meta brings the foundation model approach behind modern AI to brain research",
-        "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-10T08:32:45.000Z",
-        "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate r"
-      },
-      {
-        "title": "Reconstructing molecular structures with AI",
-        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-10T08:00:00.000Z",
-        "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
-      },
-      {
-        "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-        "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-10T02:00:00.000Z",
-        "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
-      },
-      {
-        "title": "Nvidia just issued a slew of new warnings about problems with its business",
-        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-10T00:38:14.000Z",
-        "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
-      },
-      {
-        "title": "Phonon TTS now speaks 15 languages",
-        "url": "https://huggingface.co/blog/phonon-15-languages",
-        "source": "Hugging Face Blog",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "summary": ""
-      },
-      {
-        "title": "Accelerating Color’s beta development with open models",
-        "url": "https://huggingface.co/blog/color-speech",
-        "source": "Hugging Face Blog",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "summary": ""
-      },
-      {
-        "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-        "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-        "source": "Hugging Face Blog",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "summary": ""
-      },
-      {
-        "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-09T23:19:04.000Z",
-        "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat "
-      },
-      {
-        "title": "Try your Google AI Ultra plan in eligible coding agents",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-        "source": "Google AI Blog",
-        "publishedAt": "2026-12-09T22:30:00.000Z",
-        "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
-      },
-      {
-        "title": "Former product chief at X launches trust infrastructure startup called Foil",
-        "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-09T22:26:39.000Z",
-        "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life"
-      },
-      {
-        "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-        "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-09T22:19:32.000Z",
-        "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 b"
       }
     ]
   }
