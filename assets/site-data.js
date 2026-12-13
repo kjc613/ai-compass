@@ -3232,14 +3232,84 @@ window.SITE_DATA = {
     }
   ],
   "newsData": {
-    "updatedAt": "2026-12-12T12:01:38.956Z",
+    "updatedAt": "2026-12-13T09:51:02.532Z",
     "items": [
+      {
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-12T20:50:56.000Z",
+        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+      },
+      {
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-12T19:13:02.000Z",
+        "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, re"
+      },
+      {
+        "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+        "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-12T18:41:18.000Z",
+        "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scene"
+      },
+      {
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-12T18:00:00.000Z",
+        "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the "
+      },
+      {
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-12T17:27:55.000Z",
+        "summary": "OpenAI reportedly missed most of its revenue targets in November."
+      },
+      {
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-12T17:24:57.000Z",
+        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technic"
+      },
+      {
+        "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+        "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-12T17:18:55.000Z",
+        "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on t"
+      },
+      {
+        "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+        "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-12T12:41:15.000Z",
+        "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-"
+      },
+      {
+        "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+        "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-12T12:20:45.000Z",
+        "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers ana"
+      },
       {
         "title": "AI fan films have none of their low-budget predecessors’ human charm",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
         "source": "The Verge AI",
         "publishedAt": "2026-12-12T12:00:00.000Z",
         "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how "
+      },
+      {
+        "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+        "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-12T11:58:53.000Z",
+        "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups "
       },
       {
         "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
@@ -3312,13 +3382,6 @@ window.SITE_DATA = {
         "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. In"
       },
       {
-        "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
-        "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-11T16:19:10.000Z",
-        "summary": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 p"
-      },
-      {
         "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
         "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html",
         "source": "AWS Machine Learning Blog",
@@ -3380,13 +3443,6 @@ window.SITE_DATA = {
         "source": "The Verge AI",
         "publishedAt": "2026-12-11T13:00:00.000Z",
         "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives"
-      },
-      {
-        "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
-        "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-11T12:29:30.000Z",
-        "summary": "Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building p"
       },
       {
         "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
@@ -3459,13 +3515,6 @@ window.SITE_DATA = {
         "summary": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Am"
       },
       {
-        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-        "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-10T21:28:16.000Z",
-        "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door "
-      },
-      {
         "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
         "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
         "source": "TechCrunch AI",
@@ -3480,39 +3529,11 @@ window.SITE_DATA = {
         "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI"
       },
       {
-        "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-        "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-10T20:55:33.000Z",
-        "summary": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper"
-      },
-      {
-        "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-        "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-10T20:20:21.000Z",
-        "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, i"
-      },
-      {
         "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
         "url": "https://databox.com/ai-analyst-performance-questions",
         "source": "AWS Machine Learning Blog",
         "publishedAt": "2026-12-10T20:12:17.000Z",
         "summary": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. "
-      },
-      {
-        "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
-        "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-10T19:35:48.000Z",
-        "summary": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator d"
-      },
-      {
-        "title": "Google’s new Gemini transcription models are built right into the app",
-        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-10T19:29:32.000Z",
-        "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Trans"
       },
       {
         "title": "The Open Data Behind Nemotron Models",
@@ -3632,27 +3653,6 @@ window.SITE_DATA = {
         "source": "OpenAI News",
         "publishedAt": "2026-12-10T15:00:00.000Z",
         "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
-      },
-      {
-        "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-10T14:58:02.000Z",
-        "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
-      },
-      {
-        "title": "Honoring human rights defenders",
-        "url": "https://openai.com/index/honoring-human-rights-defenders",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-10T14:00:00.000Z",
-        "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
-      },
-      {
-        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-        "source": "Google DeepMind Blog",
-        "publishedAt": "2026-12-10T13:59:25.000Z",
-        "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
       }
     ]
   }
