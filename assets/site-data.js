@@ -3232,8 +3232,85 @@ window.SITE_DATA = {
     }
   ],
   "newsData": {
-    "updatedAt": "2026-12-13T09:51:02.532Z",
+    "updatedAt": "2026-12-14T10:20:13.838Z",
     "items": [
+      {
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "url": "https://pubsonline.informs.org/doi/full/10.1287/mksc.2025.0262",
+        "source": "MIT Technology Review",
+        "publishedAt": "2026-12-14T10:00:00.000Z",
+        "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups"
+      },
+      {
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-13T21:51:05.000Z",
+        "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+      },
+      {
+        "title": "Claude users’ biggest request is AI safety",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-13T19:33:17.000Z",
+        "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+      },
+      {
+        "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+        "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-13T19:15:52.000Z",
+        "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already not"
+      },
+      {
+        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-13T16:00:00.000Z",
+        "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+      },
+      {
+        "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+        "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-13T15:08:42.000Z",
+        "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining"
+      },
+      {
+        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-13T15:00:00.000Z",
+        "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+      },
+      {
+        "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+        "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-13T14:35:39.000Z",
+        "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoo"
+      },
+      {
+        "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+        "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-13T13:22:12.000Z",
+        "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a w"
+      },
+      {
+        "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+        "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-13T11:22:52.000Z",
+        "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says t"
+      },
+      {
+        "title": "How decades of human management research could guide the design of AI agent teams",
+        "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-13T10:41:16.000Z",
+        "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational r"
+      },
       {
         "title": "Google may have paused its work with data labeling startup Mercor",
         "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -3305,20 +3382,6 @@ window.SITE_DATA = {
         "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how "
       },
       {
-        "title": "Real-world business test shows leading AI agents still cannot turn a profit",
-        "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-12T11:58:53.000Z",
-        "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups "
-      },
-      {
-        "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
-        "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-12T11:01:38.000Z",
-        "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main "
-      },
-      {
         "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
         "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
         "source": "TechCrunch AI",
@@ -3340,27 +3403,6 @@ window.SITE_DATA = {
         "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
       },
       {
-        "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-        "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-11T20:45:53.000Z",
-        "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persi"
-      },
-      {
-        "title": "Midjourney is back with a major V9 update to its AI image generator",
-        "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-11T19:43:33.000Z",
-        "summary": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex task"
-      },
-      {
-        "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
-        "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-11T19:28:21.000Z",
-        "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things d"
-      },
-      {
         "title": "Introducing GPT‑6.3 Astra",
         "url": "https://openai.com/index/introducing-gpt-6-3-astra",
         "source": "OpenAI News",
@@ -3373,13 +3415,6 @@ window.SITE_DATA = {
         "source": "The Verge AI",
         "publishedAt": "2026-12-11T19:00:00.000Z",
         "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. N"
-      },
-      {
-        "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-        "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-11T17:47:29.000Z",
-        "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. In"
       },
       {
         "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
@@ -3618,41 +3653,6 @@ window.SITE_DATA = {
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-10T16:39:55.000Z",
         "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
-      },
-      {
-        "title": "Our work with the Farm Bureau to support U.S. farmers",
-        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-        "source": "Google AI Blog",
-        "publishedAt": "2026-12-10T16:00:00.000Z",
-        "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
-      },
-      {
-        "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-        "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-10T16:00:00.000Z",
-        "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, X"
-      },
-      {
-        "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-        "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-10T15:20:13.000Z",
-        "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
-      },
-      {
-        "title": "Training the next Olmo with Google Cloud TPUs",
-        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-        "source": "Hugging Face Blog",
-        "publishedAt": "2026-12-10T15:05:52.000Z",
-        "summary": ""
-      },
-      {
-        "title": "Investing in San Francisco",
-        "url": "https://openai.com/index/investing-in-san-francisco-housing",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-10T15:00:00.000Z",
-        "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
       }
     ]
   }
