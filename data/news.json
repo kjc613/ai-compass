@@ -1,12 +1,201 @@
 {
-  "updatedAt": "2026-12-18T01:51:31.610Z",
+  "updatedAt": "2026-12-19T01:46:32.916Z",
   "items": [
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T23:43:27.000Z",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-18T23:04:08.000Z",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, Ope"
+    },
+    {
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-18T22:37:33.000Z",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of A"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T22:19:44.000Z",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T20:48:26.000Z",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of deve"
+    },
+    {
+      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-18T19:14:55.000Z",
+      "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings"
+    },
+    {
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://z.ai/blog/glm-5.4",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-18T19:10:24.000Z",
+      "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it"
+    },
+    {
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/generative-ai-inference-recommendations.html",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-18T18:44:55.000Z",
+      "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest la"
+    },
+    {
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-18T18:34:29.000Z",
+      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setti"
+    },
+    {
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-cost-observability.html",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-18T18:17:12.000Z",
+      "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon"
+    },
+    {
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-18T17:43:37.000Z",
+      "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on came"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+    },
+    {
+      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-18T15:10:36.000Z",
+      "summary": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure rea"
+    },
+    {
+      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+      "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-18T13:22:46.000Z",
+      "summary": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best mo"
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-18T13:00:03.000Z",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test"
+    },
+    {
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-18T11:49:29.000Z",
+      "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points o"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
+      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+      "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-18T11:05:32.000Z",
+      "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking"
+    },
+    {
+      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-18T10:39:24.000Z",
+      "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perple"
+    },
+    {
+      "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+      "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-18T10:03:32.000Z",
+      "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and gr"
+    },
+    {
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://cleanview.co/data-centers/us",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of me"
+    },
+    {
+      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-18T08:55:23.000Z",
+      "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party to"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "summary": ""
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-18T02:01:55.000Z",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how "
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-18T01:32:25.000Z",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
     },
     {
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -16,10 +205,38 @@
       "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
     },
     {
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+    },
+    {
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "source": "Hugging Face Blog",
-      "publishedAt": "2026-12-17T22:51:03.000Z",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
       "summary": ""
     },
     {
@@ -27,7 +244,7 @@
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17T22:16:36.000Z",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims "
+      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful"
     },
     {
       "title": "Congress found a guy they’re madder at than Jensen Huang",
@@ -55,35 +272,21 @@
       "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17T20:52:29.000Z",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put"
-    },
-    {
-      "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
-      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-17T20:02:05.000Z",
-      "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and "
+      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put"
     },
     {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17T19:55:41.000Z",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
     },
     {
-      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
       "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17T19:30:32.000Z",
-      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the im"
-    },
-    {
-      "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
-      "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-17T19:25:53.000Z",
-      "summary": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of int"
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the i"
     },
     {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -100,13 +303,6 @@
       "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model "
     },
     {
-      "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
-      "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-17T18:39:41.000Z",
-      "summary": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,00"
-    },
-    {
       "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
       "url": "https://aws.amazon.com/blogs/machine-learning/production-mlops-at-gs-caltex-with-amazon-sagemaker-canvas-part-1/",
       "source": "AWS Machine Learning Blog",
@@ -114,7 +310,7 @@
       "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code"
     },
     {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17T18:29:37.000Z",
@@ -146,7 +342,7 @@
       "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17T18:00:08.000Z",
-      "summary": "Claude can also now live translate a conversation with another person"
+      "summary": "Claude can also now live translate a conversation with another person."
     },
     {
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -161,20 +357,6 @@
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17T17:42:57.000Z",
       "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
-    },
-    {
-      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-17T17:41:20.000Z",
-      "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standa"
-    },
-    {
-      "title": "Google Finance lands on iPhone with AI answers about your portfolio",
-      "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-17T17:00:48.000Z",
-      "summary": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers ab"
     },
     {
       "title": "Global post-election report",
@@ -198,18 +380,11 @@
       "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
     },
     {
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
-    },
-    {
-      "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
-      "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-17T16:53:32.000Z",
-      "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. "
     },
     {
       "title": "Where to split large models across GPU nodes, Part 1: Training",
@@ -240,186 +415,11 @@
       "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
     },
     {
-      "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-      "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-17T15:19:58.000Z",
-      "summary": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find push"
-    },
-    {
-      "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-      "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-17T15:06:45.000Z",
-      "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tas"
-    },
-    {
       "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
       "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "source": "The Verge AI",
       "publishedAt": "2026-12-17T15:00:00.000Z",
       "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also"
-    },
-    {
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T14:30:22.000Z",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting"
-    },
-    {
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
-    },
-    {
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-17T13:30:00.000Z",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agen"
-    },
-    {
-      "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
-      "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-17T12:47:00.000Z",
-      "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web "
-    },
-    {
-      "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
-      "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-17T12:03:01.000Z",
-      "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state "
-    },
-    {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/08/18/1142188/ai-recursive-self-improvement/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-17T09:40:09.000Z",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, "
-    },
-    {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T04:53:24.000Z",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
-    },
-    {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T01:09:22.000Z",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17T00:21:58.000Z",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce comp"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI News",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
-    },
-    {
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-16T22:01:11.000Z",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, t"
-    },
-    {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-16T20:48:54.000Z",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rathe"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind Blog",
-      "publishedAt": "2026-12-16T20:03:38.000Z",
-      "summary": ""
-    },
-    {
-      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
-      "url": "https://www.sevii.com/",
-      "source": "AWS Machine Learning Blog",
-      "publishedAt": "2026-12-16T19:53:32.000Z",
-      "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, a"
-    },
-    {
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T18:30:00.000Z",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says yo"
-    },
-    {
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T18:20:59.000Z",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On "
-    },
-    {
-      "title": "Trust in Depth at work: Let agents do more, on your terms",
-      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-giving-agents-more-autonomy-without-losing-control/",
-      "source": "AWS Machine Learning Blog",
-      "publishedAt": "2026-12-16T16:43:51.000Z",
-      "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule throug"
-    },
-    {
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T16:33:19.000Z",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the "
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "Google DeepMind Blog",
-      "publishedAt": "2026-12-16T16:00:35.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
-    },
-    {
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-16T15:45:27.000Z",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing"
     }
   ]
 }
