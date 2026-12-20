@@ -3232,8 +3232,113 @@ window.SITE_DATA = {
     }
   ],
   "newsData": {
-    "updatedAt": "2026-12-19T01:46:32.916Z",
+    "updatedAt": "2026-12-20T01:32:44.652Z",
     "items": [
+      {
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-19T20:43:28.000Z",
+        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “c"
+      },
+      {
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-19T20:05:57.000Z",
+        "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+      },
+      {
+        "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+        "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-19T18:46:58.000Z",
+        "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential "
+      },
+      {
+        "title": "The year AI got better, and the backlash got worse",
+        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-19T15:00:00.000Z",
+        "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a "
+      },
+      {
+        "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+        "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-19T14:30:32.000Z",
+        "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now "
+      },
+      {
+        "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+        "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-19T14:17:14.000Z",
+        "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research proje"
+      },
+      {
+        "title": "Of course AI can’t make GTA VI",
+        "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-19T14:00:00.000Z",
+        "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the bigg"
+      },
+      {
+        "title": "Our favorite Installer things of 2026",
+        "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-19T13:00:00.000Z",
+        "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can r"
+      },
+      {
+        "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+        "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-19T12:48:12.000Z",
+        "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and foll"
+      },
+      {
+        "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+        "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-19T12:41:16.000Z",
+        "summary": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. "
+      },
+      {
+        "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+        "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-19T12:31:48.000Z",
+        "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic re"
+      },
+      {
+        "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+        "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-19T12:04:45.000Z",
+        "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during t"
+      },
+      {
+        "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+        "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-19T11:09:35.000Z",
+        "summary": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring"
+      },
+      {
+        "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+        "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-19T10:00:53.000Z",
+        "summary": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperf"
+      },
+      {
+        "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+        "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-19T08:50:32.000Z",
+        "summary": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was"
+      },
       {
         "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
         "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -3270,13 +3375,6 @@ window.SITE_DATA = {
         "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of deve"
       },
       {
-        "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-        "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-18T19:14:55.000Z",
-        "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings"
-      },
-      {
         "title": "Introducing GLM 5.4 on Amazon Bedrock",
         "url": "https://z.ai/blog/glm-5.4",
         "source": "AWS Machine Learning Blog",
@@ -3291,25 +3389,11 @@ window.SITE_DATA = {
         "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest la"
       },
       {
-        "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-        "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-18T18:34:29.000Z",
-        "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setti"
-      },
-      {
         "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
         "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-cost-observability.html",
         "source": "AWS Machine Learning Blog",
         "publishedAt": "2026-12-18T18:17:12.000Z",
         "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon"
-      },
-      {
-        "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
-        "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-18T17:43:37.000Z",
-        "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on came"
       },
       {
         "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -3326,32 +3410,11 @@ window.SITE_DATA = {
         "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
       },
       {
-        "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-        "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-18T15:10:36.000Z",
-        "summary": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure rea"
-      },
-      {
-        "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-        "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-18T13:22:46.000Z",
-        "summary": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best mo"
-      },
-      {
         "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
         "source": "The Verge AI",
         "publishedAt": "2026-12-18T13:00:03.000Z",
         "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test"
-      },
-      {
-        "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
-        "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-18T11:49:29.000Z",
-        "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points o"
       },
       {
         "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -3361,39 +3424,11 @@ window.SITE_DATA = {
         "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       },
       {
-        "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
-        "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-18T11:05:32.000Z",
-        "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking"
-      },
-      {
-        "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-        "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-18T10:39:24.000Z",
-        "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perple"
-      },
-      {
-        "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
-        "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-18T10:03:32.000Z",
-        "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and gr"
-      },
-      {
         "title": "The shocking methane math of the data center boom",
         "url": "https://cleanview.co/data-centers/us",
         "source": "MIT Technology Review",
         "publishedAt": "2026-12-18T10:00:00.000Z",
         "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of me"
-      },
-      {
-        "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-        "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-18T08:55:23.000Z",
-        "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party to"
       },
       {
         "title": "How we built Intelligent UI in ChatGPT",
@@ -3618,41 +3653,6 @@ window.SITE_DATA = {
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-17T17:00:00.000Z",
         "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
-      },
-      {
-        "title": "Where to split large models across GPU nodes, Part 1: Training",
-        "url": "https://aws.amazon.com/hpc/efa/",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-17T16:07:20.000Z",
-        "summary": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you "
-      },
-      {
-        "title": "Where to split large models across GPU nodes, Part 2: Inference",
-        "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-17T16:07:06.000Z",
-        "summary": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and Sag"
-      },
-      {
-        "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
-        "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-ai-optimizer.html",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-17T16:02:12.000Z",
-        "summary": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests"
-      },
-      {
-        "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-        "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-17T15:21:16.000Z",
-        "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
-      },
-      {
-        "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-        "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-17T15:00:00.000Z",
-        "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also"
       }
     ]
   }
