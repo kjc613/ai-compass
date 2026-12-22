@@ -3232,14 +3232,301 @@ window.SITE_DATA = {
     }
   ],
   "newsData": {
-    "updatedAt": "2026-12-21T01:41:48.409Z",
+    "updatedAt": "2026-12-22T03:36:57.519Z",
     "items": [
+      {
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-21T23:05:26.000Z",
+        "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in "
+      },
+      {
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-21T21:55:48.000Z",
+        "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of thei"
+      },
+      {
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-21T21:35:40.000Z",
+        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+      },
+      {
+        "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+        "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/dataset-generation.html",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T21:20:55.000Z",
+        "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, "
+      },
+      {
+        "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+        "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-21T21:06:47.000Z",
+        "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The "
+      },
+      {
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-21T20:14:47.000Z",
+        "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+      },
+      {
+        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+        "url": "https://aws.amazon.com/bedrock/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T19:58:28.000Z",
+        "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together,"
+      },
+      {
+        "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+        "url": "https://www.snaplogic.com/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T19:48:44.000Z",
+        "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-ph"
+      },
+      {
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-21T19:30:00.000Z",
+        "summary": "Pricing will remain the same for both models."
+      },
+      {
+        "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+        "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-21T19:28:37.000Z",
+        "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine "
+      },
+      {
+        "title": "Why biologists sense an AI reckoning ahead",
+        "url": "https://forms.technologyreview.com/newsletters/ai-demystified-the-algorithm/",
+        "source": "MIT Technology Review",
+        "publishedAt": "2026-12-21T19:26:41.000Z",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthrop"
+      },
+      {
+        "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T19:01:49.000Z",
+        "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, T"
+      },
+      {
+        "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+        "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-21570-1.png",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T19:00:09.000Z",
+        "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses gener"
+      },
+      {
+        "title": "Anthropic debuts new models with controversial restrictions on AI research",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-21T19:00:00.000Z",
+        "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professio"
+      },
+      {
+        "title": "Cyber security LLM training and long-context inference at TrendAI",
+        "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22019-1-1.png",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-21T18:57:41.000Z",
+        "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM,"
+      },
+      {
+        "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+        "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-21T18:55:59.000Z",
+        "summary": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em."
+      },
+      {
+        "title": "Another AI employee leaves Google over frontier pacing concerns",
+        "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-21T18:13:37.000Z",
+        "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier"
+      },
+      {
+        "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-21T18:12:39.000Z",
+        "summary": ""
+      },
+      {
+        "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-21T18:05:35.000Z",
+        "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+      },
+      {
+        "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+        "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-21T17:47:33.000Z",
+        "summary": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily "
+      },
+      {
+        "title": "New York requires AI developers to disclose what data they train their models on",
+        "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-21T17:44:41.000Z",
+        "summary": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata "
+      },
+      {
+        "title": "Proton takes on Google Translate with a privacy-focused translation service",
+        "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-21T17:42:29.000Z",
+        "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
+      },
+      {
+        "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+        "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-21T17:38:31.000Z",
+        "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI h"
+      },
+      {
+        "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+        "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-21T17:09:23.000Z",
+        "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two wee"
+      },
+      {
+        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "source": "Hugging Face Blog",
+        "publishedAt": "2026-12-21T17:08:49.000Z",
+        "summary": ""
+      },
+      {
+        "title": "Earendil releases Pi Roam, an open source agentic operating system",
+        "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-21T17:00:00.000Z",
+        "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+      },
+      {
+        "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+        "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-21T16:42:11.000Z",
+        "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness "
+      },
+      {
+        "title": "70 of our most helpful tips and prompts of 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+        "source": "Google AI Blog",
+        "publishedAt": "2026-12-21T16:00:00.000Z",
+        "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
+      },
+      {
+        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+        "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-21T15:00:00.000Z",
+        "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’"
+      },
+      {
+        "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+        "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-21T14:52:36.000Z",
+        "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
+      },
+      {
+        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+        "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-21T14:34:10.000Z",
+        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+      },
+      {
+        "title": "Introducing OpenAI Voyager",
+        "url": "https://openai.com/index/voyager",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-21T14:00:00.000Z",
+        "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve pr"
+      },
+      {
+        "title": "Instinct is the first AI agent given access to Amazon listings",
+        "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-21T14:00:00.000Z",
+        "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first thir"
+      },
+      {
+        "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+        "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-21T13:25:04.000Z",
+        "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small "
+      },
+      {
+        "title": "When we look at AI all we see is ourselves",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-21T12:00:00.000Z",
+        "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; "
+      },
+      {
+        "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+        "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-21T10:52:47.000Z",
+        "summary": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is"
+      },
+      {
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-21T06:00:00.000Z",
+        "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+      },
+      {
+        "title": "The next generation of game development",
+        "url": "https://openai.com/index/next-generation-game-development",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-21T05:44:00.000Z",
+        "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+      },
+      {
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-21T02:03:04.000Z",
+        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening"
+      },
       {
         "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
         "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-21T01:00:00.000Z",
         "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+      },
+      {
+        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
+      },
+      {
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
       {
         "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -3277,74 +3564,11 @@ window.SITE_DATA = {
         "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it bui"
       },
       {
-        "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-        "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-20T16:03:37.000Z",
-        "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating fr"
-      },
-      {
-        "title": "Tech companies are using terms of service to block independent AI tests",
-        "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-20T15:54:23.000Z",
-        "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product a"
-      },
-      {
-        "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-        "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-20T13:58:05.000Z",
-        "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97"
-      },
-      {
-        "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
-        "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-20T13:38:00.000Z",
-        "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds"
-      },
-      {
-        "title": "Maybe your AI setup doesn't need a whole team of agents after all",
-        "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-20T13:15:42.000Z",
-        "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized "
-      },
-      {
         "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
         "source": "The Verge AI",
         "publishedAt": "2026-12-20T11:59:15.000Z",
         "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for de"
-      },
-      {
-        "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
-        "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-20T11:56:11.000Z",
-        "summary": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is socia"
-      },
-      {
-        "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-        "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-20T11:15:08.000Z",
-        "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsol"
-      },
-      {
-        "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
-        "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-20T10:35:53.000Z",
-        "summary": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help t"
-      },
-      {
-        "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-        "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-20T10:00:20.000Z",
-        "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software."
       },
       {
         "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -3389,32 +3613,11 @@ window.SITE_DATA = {
         "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
       },
       {
-        "title": "ChatGPT’s Skydive voice control is now on Windows",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-18T23:04:08.000Z",
-        "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, Ope"
-      },
-      {
-        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-        "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-18T22:37:33.000Z",
-        "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of A"
-      },
-      {
         "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
         "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-18T22:19:44.000Z",
         "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
-      },
-      {
-        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-18T20:48:26.000Z",
-        "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of deve"
       },
       {
         "title": "Introducing GLM 5.4 on Amazon Bedrock",
@@ -3445,214 +3648,11 @@ window.SITE_DATA = {
         "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
       },
       {
-        "title": "OpenAI adds live video chat to ChatGPT",
-        "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-18T16:00:00.000Z",
-        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
-      },
-      {
-        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-18T13:00:03.000Z",
-        "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test"
-      },
-      {
         "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "url": "https://openai.com/index/human-oversight-of-ai-research",
         "source": "OpenAI News",
         "publishedAt": "2026-12-18T11:30:00.000Z",
         "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
-      },
-      {
-        "title": "The shocking methane math of the data center boom",
-        "url": "https://cleanview.co/data-centers/us",
-        "source": "MIT Technology Review",
-        "publishedAt": "2026-12-18T10:00:00.000Z",
-        "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of me"
-      },
-      {
-        "title": "How we built Intelligent UI in ChatGPT",
-        "url": "https://openai.com/index/how-we-built-intelligent-ui",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-18T08:00:00.000Z",
-        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
-      },
-      {
-        "title": "Introducing GPT-Live-1.2 with full-duplex video",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-18T08:00:00.000Z",
-        "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
-      },
-      {
-        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-        "source": "Hugging Face Blog",
-        "publishedAt": "2026-12-18T05:00:13.000Z",
-        "summary": ""
-      },
-      {
-        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-18T02:01:55.000Z",
-        "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how "
-      },
-      {
-        "title": "Thinking Machines launches its real-time AI model in limited preview",
-        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-18T01:32:25.000Z",
-        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
-      },
-      {
-        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-18T01:02:00.000Z",
-        "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
-      },
-      {
-        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
-      },
-      {
-        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-        "url": "https://openai.com/business/customer-stories/qodo",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-18T00:00:00.000Z",
-        "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
-      },
-      {
-        "title": "Market beyond your means",
-        "url": "https://openai.com/index/market-beyond-your-means",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-      },
-      {
-        "title": "From better models to faster inference with Etched",
-        "url": "https://openai.com/index/faster-inference-with-etched",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-18T00:00:00.000Z",
-        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
-      },
-      {
-        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-        "source": "Hugging Face Blog",
-        "publishedAt": "2026-12-18T00:00:00.000Z",
-        "summary": ""
-      },
-      {
-        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-        "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-17T22:16:36.000Z",
-        "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful"
-      },
-      {
-        "title": "Congress found a guy they’re madder at than Jensen Huang",
-        "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-17T21:56:23.000Z",
-        "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours,"
-      },
-      {
-        "title": "Build and refine dashboards through conversation in AWS Quick",
-        "url": "https://aws.amazon.com/quick/",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-17T21:02:54.000Z",
-        "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category"
-      },
-      {
-        "title": "Mercor acknowledges customers paused projects after security incident",
-        "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-17T20:58:38.000Z",
-        "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
-      },
-      {
-        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-        "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-17T20:52:29.000Z",
-        "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put"
-      },
-      {
-        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-17T19:55:41.000Z",
-        "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
-      },
-      {
-        "title": "Small pipes could be a big business — if Autofac can automate it",
-        "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-17T19:30:32.000Z",
-        "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the i"
-      },
-      {
-        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-        "source": "Hugging Face Blog",
-        "publishedAt": "2026-12-17T19:24:18.000Z",
-        "summary": ""
-      },
-      {
-        "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-17T18:53:08.000Z",
-        "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model "
-      },
-      {
-        "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-        "url": "https://aws.amazon.com/blogs/machine-learning/production-mlops-at-gs-caltex-with-amazon-sagemaker-canvas-part-1/",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-17T18:31:34.000Z",
-        "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code"
-      },
-      {
-        "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-        "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-17T18:29:37.000Z",
-        "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets i"
-      },
-      {
-        "title": "Lovable now lets you vibe-code native iOS and Android apps",
-        "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-17T18:09:35.000Z",
-        "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
-      },
-      {
-        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-        "source": "Hugging Face Blog",
-        "publishedAt": "2026-12-17T17:52:43.000Z",
-        "summary": ""
-      },
-      {
-        "title": "Global post-election report",
-        "url": "https://openai.com/index/global-post-election-report",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-17T17:00:00.000Z",
-        "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
-      },
-      {
-        "title": "Introducing EmbeddingGemma for Biomedicine",
-        "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-        "source": "Google AI Blog",
-        "publishedAt": "2026-12-17T17:00:00.000Z",
-        "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
       }
     ]
   }
