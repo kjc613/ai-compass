@@ -3232,8 +3232,99 @@ window.SITE_DATA = {
     }
   ],
   "newsData": {
-    "updatedAt": "2026-12-24T02:57:59.041Z",
+    "updatedAt": "2026-12-25T02:50:43.205Z",
     "items": [
+      {
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-24T22:32:42.000Z",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art an"
+      },
+      {
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-24T18:00:00.000Z",
+        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware"
+      },
+      {
+        "title": "Why tech made us feel insane this year",
+        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-24T16:01:28.000Z",
+        "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+      },
+      {
+        "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+        "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-24T15:01:33.000Z",
+        "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessio"
+      },
+      {
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-24T15:00:00.000Z",
+        "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+      },
+      {
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-24T13:08:03.000Z",
+        "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to"
+      },
+      {
+        "title": "The night sky is not your server farm",
+        "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-24T12:00:00.000Z",
+        "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the sol"
+      },
+      {
+        "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+        "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-24T11:46:27.000Z",
+        "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vuln"
+      },
+      {
+        "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+        "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-24T11:23:16.000Z",
+        "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing "
+      },
+      {
+        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-24T10:50:37.000Z",
+        "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered t"
+      },
+      {
+        "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+        "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-24T09:55:58.000Z",
+        "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency"
+      },
+      {
+        "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+        "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-24T09:45:30.000Z",
+        "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 millio"
+      },
+      {
+        "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+        "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-24T08:50:06.000Z",
+        "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and s"
+      },
       {
         "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
         "url": "https://aws.amazon.com/bedrock/guardrails/",
@@ -3275,6 +3366,13 @@ window.SITE_DATA = {
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-23T18:51:10.000Z",
         "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two ne"
+      },
+      {
+        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-23T18:12:10.000Z",
+        "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
       },
       {
         "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -3354,25 +3452,11 @@ window.SITE_DATA = {
         "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enro"
       },
       {
-        "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-        "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-23T11:25:58.000Z",
-        "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found "
-      },
-      {
         "title": "This $99 phone has a vibe-codable OS",
         "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
         "source": "The Verge AI",
         "publishedAt": "2026-12-23T10:39:56.000Z",
         "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone fro"
-      },
-      {
-        "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
-        "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-23T08:35:56.000Z",
-        "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The tr"
       },
       {
         "title": "Animating worlds",
@@ -3403,13 +3487,6 @@ window.SITE_DATA = {
         "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and A"
       },
       {
-        "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-22T22:54:35.000Z",
-        "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of "
-      },
-      {
         "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
         "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html",
         "source": "AWS Machine Learning Blog",
@@ -3431,39 +3508,11 @@ window.SITE_DATA = {
         "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
       },
       {
-        "title": "Mathematicians challenge OpenAI to show its receipts",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-22T19:43:10.000Z",
-        "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \""
-      },
-      {
         "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
         "url": "https://aws.amazon.com/blogs/aws/introducing-amazon-nova-2-lite-a-fast-cost-effective-reasoning-model/",
         "source": "AWS Machine Learning Blog",
         "publishedAt": "2026-12-22T19:42:53.000Z",
         "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon N"
-      },
-      {
-        "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
-        "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-22T19:33:21.000Z",
-        "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks repo"
-      },
-      {
-        "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-        "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-22T19:28:55.000Z",
-        "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the"
-      },
-      {
-        "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-        "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-22T19:11:10.000Z",
-        "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable"
       },
       {
         "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -3501,13 +3550,6 @@ window.SITE_DATA = {
         "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long"
       },
       {
-        "title": "Anthropic filters out select training data that could turn Claude against the company",
-        "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-22T14:47:18.000Z",
-        "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's sta"
-      },
-      {
         "title": "Bringing real-time security oversight to AI agents",
         "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
         "source": "Google DeepMind Blog",
@@ -3522,25 +3564,11 @@ window.SITE_DATA = {
         "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
       },
       {
-        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-22T13:27:18.000Z",
-        "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted"
-      },
-      {
         "title": "An update on OpenAI’s approach to safety cases",
         "url": "https://openai.com/index/openai-safety-cases-update",
         "source": "OpenAI News",
         "publishedAt": "2026-12-22T12:00:00.000Z",
         "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
-      },
-      {
-        "title": "Meta Muses can now talk to each other",
-        "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-22T10:41:22.000Z",
-        "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal M"
       },
       {
         "title": "Opening an OpenAI Office in Canada",
@@ -3625,34 +3653,6 @@ window.SITE_DATA = {
         "source": "AWS Machine Learning Blog",
         "publishedAt": "2026-12-21T18:57:41.000Z",
         "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM,"
-      },
-      {
-        "title": "Another AI employee leaves Google over frontier pacing concerns",
-        "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-21T18:13:37.000Z",
-        "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier"
-      },
-      {
-        "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-        "source": "Hugging Face Blog",
-        "publishedAt": "2026-12-21T18:12:39.000Z",
-        "summary": ""
-      },
-      {
-        "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-        "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-21T18:05:35.000Z",
-        "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
-      },
-      {
-        "title": "Proton takes on Google Translate with a privacy-focused translation service",
-        "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-21T17:42:29.000Z",
-        "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
       }
     ]
   }
