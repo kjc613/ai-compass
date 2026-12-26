@@ -1,6 +1,69 @@
 {
-  "updatedAt": "2026-12-25T02:50:43.205Z",
+  "updatedAt": "2026-12-26T02:41:34.666Z",
   "items": [
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could res"
+    },
+    {
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-25T19:35:47.000Z",
+      "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in re"
+    },
+    {
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-25T18:45:28.000Z",
+      "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete "
+    },
+    {
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-25T14:43:05.000Z",
+      "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court fou"
+    },
+    {
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-25T14:32:20.000Z",
+      "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence w"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board a"
+    },
+    {
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-25T10:15:53.000Z",
+      "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even"
+    },
+    {
+      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-25T09:20:41.000Z",
+      "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catc"
+    },
+    {
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-25T08:00:10.000Z",
+      "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a suc"
+    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -72,27 +135,6 @@
       "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered t"
     },
     {
-      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
-      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-24T09:55:58.000Z",
-      "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency"
-    },
-    {
-      "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
-      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-24T09:45:30.000Z",
-      "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 millio"
-    },
-    {
-      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-24T08:50:06.000Z",
-      "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and s"
-    },
-    {
       "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
       "url": "https://aws.amazon.com/bedrock/guardrails/",
       "source": "AWS Machine Learning Blog",
@@ -119,13 +161,6 @@
       "source": "AWS Machine Learning Blog",
       "publishedAt": "2026-12-23T21:52:19.000Z",
       "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a perso"
-    },
-    {
-      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-23T20:23:10.000Z",
-      "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles"
     },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -163,25 +198,11 @@
       "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according "
     },
     {
-      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-23T15:45:06.000Z",
-      "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theor"
-    },
-    {
       "title": "Claude is refusing to do a ton of math now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "source": "The Verge AI",
       "publishedAt": "2026-12-23T15:13:22.000Z",
       "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So c"
-    },
-    {
-      "title": "Coding agents can pause their own work to rewrite the software that runs them",
-      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-23T15:06:09.000Z",
-      "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent"
     },
     {
       "title": "Friend’s AI pendant is now $999 per month",
@@ -205,25 +226,11 @@
       "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature"
     },
     {
-      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-23T12:10:16.000Z",
-      "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use "
-    },
-    {
       "title": "No human in the loop",
       "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
       "source": "The Verge AI",
       "publishedAt": "2026-12-23T12:00:00.000Z",
       "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enro"
-    },
-    {
-      "title": "This $99 phone has a vibe-codable OS",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-23T10:39:56.000Z",
-      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone fro"
     },
     {
       "title": "Animating worlds",
@@ -392,13 +399,6 @@
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-21T19:30:00.000Z",
       "summary": "Pricing will remain the same for both models."
-    },
-    {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://forms.technologyreview.com/newsletters/ai-demystified-the-algorithm/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-21T19:26:41.000Z",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthrop"
     },
     {
       "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
