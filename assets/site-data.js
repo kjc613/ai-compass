@@ -3232,8 +3232,85 @@ window.SITE_DATA = {
     }
   ],
   "newsData": {
-    "updatedAt": "2026-12-26T02:41:34.666Z",
+    "updatedAt": "2026-12-27T02:06:23.600Z",
     "items": [
+      {
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-26T21:30:32.000Z",
+        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers "
+      },
+      {
+        "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+        "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-26T19:10:36.000Z",
+        "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ab"
+      },
+      {
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-26T18:25:12.000Z",
+        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+      },
+      {
+        "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+        "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-26T13:36:24.000Z",
+        "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A "
+      },
+      {
+        "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+        "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-26T11:32:50.000Z",
+        "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly h"
+      },
+      {
+        "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+        "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-26T10:19:36.000Z",
+        "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The art"
+      },
+      {
+        "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+        "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-26T09:48:43.000Z",
+        "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on"
+      },
+      {
+        "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+        "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-26T09:34:32.000Z",
+        "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic research"
+      },
+      {
+        "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+        "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-26T09:34:13.000Z",
+        "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nan"
+      },
+      {
+        "title": "Researchers test AI agents on cloning popular open-source software without source code",
+        "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-26T08:12:33.000Z",
+        "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 per"
+      },
+      {
+        "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+        "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-26T08:00:06.000Z",
+        "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even af"
+      },
       {
         "title": "2026 was the year AI pace-quitting became a thing",
         "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -3249,53 +3326,11 @@ window.SITE_DATA = {
         "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in re"
       },
       {
-        "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-        "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-25T18:45:28.000Z",
-        "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete "
-      },
-      {
-        "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-        "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-25T14:43:05.000Z",
-        "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court fou"
-      },
-      {
-        "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-        "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-25T14:32:20.000Z",
-        "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence w"
-      },
-      {
         "title": "Jensen Huang and the dark side of the founder myth",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
         "source": "The Verge AI",
         "publishedAt": "2026-12-25T12:00:00.000Z",
         "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board a"
-      },
-      {
-        "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-        "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-25T10:15:53.000Z",
-        "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even"
-      },
-      {
-        "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
-        "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-25T09:20:41.000Z",
-        "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catc"
-      },
-      {
-        "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-        "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-25T08:00:10.000Z",
-        "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a suc"
       },
       {
         "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -3319,13 +3354,6 @@ window.SITE_DATA = {
         "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
       },
       {
-        "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-        "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-24T15:01:33.000Z",
-        "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessio"
-      },
-      {
         "title": "Popular to-do app Things now works with ChatGPT and Claude",
         "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
         "source": "TechCrunch AI",
@@ -3345,20 +3373,6 @@ window.SITE_DATA = {
         "source": "The Verge AI",
         "publishedAt": "2026-12-24T12:00:00.000Z",
         "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the sol"
-      },
-      {
-        "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-        "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-24T11:46:27.000Z",
-        "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vuln"
-      },
-      {
-        "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-        "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-24T11:23:16.000Z",
-        "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing "
       },
       {
         "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
@@ -3639,20 +3653,6 @@ window.SITE_DATA = {
         "source": "AWS Machine Learning Blog",
         "publishedAt": "2026-12-21T19:01:49.000Z",
         "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, T"
-      },
-      {
-        "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-        "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-21570-1.png",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-21T19:00:09.000Z",
-        "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses gener"
-      },
-      {
-        "title": "Cyber security LLM training and long-context inference at TrendAI",
-        "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22019-1-1.png",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-21T18:57:41.000Z",
-        "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM,"
       }
     ]
   }
