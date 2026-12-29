@@ -3232,8 +3232,141 @@ window.SITE_DATA = {
     }
   ],
   "newsData": {
-    "updatedAt": "2026-12-28T02:30:49.883Z",
+    "updatedAt": "2026-12-29T04:29:25.457Z",
     "items": [
+      {
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-28T22:30:28.000Z",
+        "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defen"
+      },
+      {
+        "title": "Can a word-guessing game keep AI under control?",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-28T21:27:00.000Z",
+        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+      },
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-28T20:33:01.000Z",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competi"
+      },
+      {
+        "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+        "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-28T18:41:12.000Z",
+        "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude"
+      },
+      {
+        "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/aws-agent-registry-generally-available/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-28T18:05:17.000Z",
+        "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 peo"
+      },
+      {
+        "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+        "url": "#getting-started",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-28T17:08:11.000Z",
+        "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long"
+      },
+      {
+        "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+        "url": "https://docs.aws.amazon.com/eks/latest/userguide/kubernetes-versions.html",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-28T16:30:45.000Z",
+        "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Leg"
+      },
+      {
+        "title": "6 ways to stick to your 2027 resolutions with Search",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+        "source": "Google AI Blog",
+        "publishedAt": "2026-12-28T16:00:00.000Z",
+        "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
+      },
+      {
+        "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+        "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-28T15:38:17.000Z",
+        "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked"
+      },
+      {
+        "title": "Users could be liable for what AI agents do, even when they have little control over them",
+        "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-28T15:14:57.000Z",
+        "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanf"
+      },
+      {
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-28T15:13:10.000Z",
+        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earl"
+      },
+      {
+        "title": "2026 was the year that AI changed security forever",
+        "url": "https://arstechnica.com/security/2026/09/muse-metas-extraordinarily-privileged-ai-assistant-has-a-serious-0-day/",
+        "source": "Ars Technica",
+        "publishedAt": "2026-12-28T13:00:38.000Z",
+        "summary": ""
+      },
+      {
+        "title": "I’m ready to hand my inbox over to AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-28T13:00:00.000Z",
+        "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then s"
+      },
+      {
+        "title": "The year AI broke our faith in the written world",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-28T12:30:00.000Z",
+        "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you "
+      },
+      {
+        "title": "The AI race to where?",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-28T12:00:00.000Z",
+        "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatil"
+      },
+      {
+        "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+        "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-28T11:45:23.000Z",
+        "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but"
+      },
+      {
+        "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+        "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-28T11:11:06.000Z",
+        "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could ex"
+      },
+      {
+        "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+        "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-28T10:24:36.000Z",
+        "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 millio"
+      },
+      {
+        "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+        "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-28T09:00:37.000Z",
+        "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on "
+      },
       {
         "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
         "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -3284,39 +3417,11 @@ window.SITE_DATA = {
         "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer "
       },
       {
-        "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-        "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-27T10:45:24.000Z",
-        "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model develop"
-      },
-      {
-        "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
-        "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-27T09:54:10.000Z",
-        "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison "
-      },
-      {
-        "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-        "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-27T09:50:42.000Z",
-        "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after "
-      },
-      {
         "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
         "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-26T21:30:32.000Z",
-        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers "
-      },
-      {
-        "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-        "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-26T19:10:36.000Z",
-        "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ab"
+        "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers "
       },
       {
         "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -3324,27 +3429,6 @@ window.SITE_DATA = {
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-26T18:25:12.000Z",
         "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
-      },
-      {
-        "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-        "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-26T13:36:24.000Z",
-        "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A "
-      },
-      {
-        "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-        "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-26T11:32:50.000Z",
-        "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly h"
-      },
-      {
-        "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-        "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-26T10:19:36.000Z",
-        "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The art"
       },
       {
         "title": "2026 was the year AI pace-quitting became a thing",
@@ -3473,39 +3557,11 @@ window.SITE_DATA = {
         "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according "
       },
       {
-        "title": "Claude is refusing to do a ton of math now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-23T15:13:22.000Z",
-        "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So c"
-      },
-      {
-        "title": "Friend’s AI pendant is now $999 per month",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-23T14:03:21.000Z",
-        "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the"
-      },
-      {
         "title": "The Download: Science’s existential AI crisis and the right to know",
         "url": "https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289",
         "source": "MIT Technology Review",
         "publishedAt": "2026-12-23T13:10:00.000Z",
         "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an "
-      },
-      {
-        "title": "Meta is glasslighting me on smart glasses privacy",
-        "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-23T12:30:00.000Z",
-        "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature"
-      },
-      {
-        "title": "No human in the loop",
-        "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-23T12:00:00.000Z",
-        "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enro"
       },
       {
         "title": "Animating worlds",
@@ -3592,67 +3648,11 @@ window.SITE_DATA = {
         "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
       },
       {
-        "title": "Are we in the middle of the next crypto war?",
-        "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-22T15:00:00.000Z",
-        "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long"
-      },
-      {
         "title": "Bringing real-time security oversight to AI agents",
         "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
         "source": "Google DeepMind Blog",
         "publishedAt": "2026-12-22T14:02:46.000Z",
         "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
-      },
-      {
-        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-22T13:33:18.000Z",
-        "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
-      },
-      {
-        "title": "An update on OpenAI’s approach to safety cases",
-        "url": "https://openai.com/index/openai-safety-cases-update",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-22T12:00:00.000Z",
-        "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
-      },
-      {
-        "title": "Opening an OpenAI Office in Canada",
-        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-        "source": "OpenAI News",
-        "publishedAt": "2026-12-22T00:00:00.000Z",
-        "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
-      },
-      {
-        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-21T21:55:48.000Z",
-        "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of thei"
-      },
-      {
-        "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-        "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/dataset-generation.html",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-21T21:20:55.000Z",
-        "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, "
-      },
-      {
-        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-        "url": "https://aws.amazon.com/bedrock/",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-21T19:58:28.000Z",
-        "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together,"
-      },
-      {
-        "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-        "url": "https://www.snaplogic.com/",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-21T19:48:44.000Z",
-        "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-ph"
       }
     ]
   }
