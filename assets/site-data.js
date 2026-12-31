@@ -3232,8 +3232,127 @@ window.SITE_DATA = {
     }
   ],
   "newsData": {
-    "updatedAt": "2026-12-30T03:08:11.900Z",
+    "updatedAt": "2026-12-31T03:14:57.511Z",
     "items": [
+      {
+        "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+        "url": "https://aws.amazon.com/sagemaker/ai/hyperpod/",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-30T23:30:18.000Z",
+        "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configuratio"
+      },
+      {
+        "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+        "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22316-1.png",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-30T19:26:23.000Z",
+        "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live opera"
+      },
+      {
+        "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+        "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-30T18:17:47.000Z",
+        "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change c"
+      },
+      {
+        "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+        "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-30T17:35:15.000Z",
+        "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers tu"
+      },
+      {
+        "title": "When AI agents call, South Korea says it's OK to hang up",
+        "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-30T16:38:56.000Z",
+        "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using "
+      },
+      {
+        "title": "Dropbox transforms product launch process with AWS Quick",
+        "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/28/ML-20940-1-1.png",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-30T16:32:47.000Z",
+        "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual pro"
+      },
+      {
+        "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+        "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/18/ML-22655-1.png",
+        "source": "AWS Machine Learning Blog",
+        "publishedAt": "2026-12-30T16:30:52.000Z",
+        "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic A"
+      },
+      {
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "source": "TechCrunch AI",
+        "publishedAt": "2026-12-30T15:27:00.000Z",
+        "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+      },
+      {
+        "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+        "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-30T14:46:24.000Z",
+        "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control ca"
+      },
+      {
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-30T14:28:47.000Z",
+        "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a per"
+      },
+      {
+        "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+        "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-30T13:26:54.000Z",
+        "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, c"
+      },
+      {
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-30T13:00:00.000Z",
+        "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industr"
+      },
+      {
+        "title": "The year AI hacked it all",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-30T12:00:00.000Z",
+        "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security"
+      },
+      {
+        "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+        "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-30T11:21:33.000Z",
+        "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says"
+      },
+      {
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "source": "The Verge AI",
+        "publishedAt": "2026-12-30T11:00:48.000Z",
+        "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email s"
+      },
+      {
+        "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+        "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-30T10:08:23.000Z",
+        "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal"
+      },
+      {
+        "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+        "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-30T09:41:34.000Z",
+        "summary": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI "
+      },
       {
         "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
         "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -3268,13 +3387,6 @@ window.SITE_DATA = {
         "source": "The Decoder",
         "publishedAt": "2026-12-29T19:06:07.000Z",
         "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabyt"
-      },
-      {
-        "title": "Hacker steals code from two of Google's Gemini AI models",
-        "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-29T17:35:23.000Z",
-        "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal"
       },
       {
         "title": "Reuse Layer: What compounds when AI engineers leave the room",
@@ -3354,34 +3466,6 @@ window.SITE_DATA = {
         "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash"
       },
       {
-        "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
-        "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-29T11:00:10.000Z",
-        "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President G"
-      },
-      {
-        "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-        "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-29T10:16:13.000Z",
-        "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2"
-      },
-      {
-        "title": "Amazon's Health AI points out potential security flaws in its own code",
-        "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-29T10:01:39.000Z",
-        "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the resear"
-      },
-      {
-        "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-        "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-29T09:35:14.000Z",
-        "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and "
-      },
-      {
         "title": "AI’s gift to workers in 2027 could be more security holes to patch",
         "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
         "source": "TechCrunch AI",
@@ -3401,13 +3485,6 @@ window.SITE_DATA = {
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-28T20:33:01.000Z",
         "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competi"
-      },
-      {
-        "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-        "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-28T18:41:12.000Z",
-        "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude"
       },
       {
         "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
@@ -3438,20 +3515,6 @@ window.SITE_DATA = {
         "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
       },
       {
-        "title": "Anthropic faces criticism over hidden data collection in Claude apps",
-        "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-28T15:38:17.000Z",
-        "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked"
-      },
-      {
-        "title": "Users could be liable for what AI agents do, even when they have little control over them",
-        "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-        "source": "The Decoder",
-        "publishedAt": "2026-12-28T15:14:57.000Z",
-        "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanf"
-      },
-      {
         "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
         "source": "The Verge AI",
@@ -3464,27 +3527,6 @@ window.SITE_DATA = {
         "source": "Ars Technica",
         "publishedAt": "2026-12-28T13:00:38.000Z",
         "summary": ""
-      },
-      {
-        "title": "I’m ready to hand my inbox over to AI",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-28T13:00:00.000Z",
-        "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then s"
-      },
-      {
-        "title": "The year AI broke our faith in the written world",
-        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-28T12:30:00.000Z",
-        "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you "
-      },
-      {
-        "title": "The AI race to where?",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-28T12:00:00.000Z",
-        "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatil"
       },
       {
         "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -3534,13 +3576,6 @@ window.SITE_DATA = {
         "source": "TechCrunch AI",
         "publishedAt": "2026-12-25T23:25:29.000Z",
         "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could res"
-      },
-      {
-        "title": "Jensen Huang and the dark side of the founder myth",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-        "source": "The Verge AI",
-        "publishedAt": "2026-12-25T12:00:00.000Z",
-        "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board a"
       },
       {
         "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -3599,25 +3634,11 @@ window.SITE_DATA = {
         "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two ne"
       },
       {
-        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-        "source": "TechCrunch AI",
-        "publishedAt": "2026-12-23T18:12:10.000Z",
-        "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
-      },
-      {
         "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
         "url": "https://aws.amazon.com/quick/",
         "source": "AWS Machine Learning Blog",
         "publishedAt": "2026-12-23T16:21:50.000Z",
         "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a f"
-      },
-      {
-        "title": "The Download: Science’s existential AI crisis and the right to know",
-        "url": "https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289",
-        "source": "MIT Technology Review",
-        "publishedAt": "2026-12-23T13:10:00.000Z",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an "
       },
       {
         "title": "Animating worlds",
@@ -3632,27 +3653,6 @@ window.SITE_DATA = {
         "source": "OpenAI News",
         "publishedAt": "2026-12-23T00:00:00.000Z",
         "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
-      },
-      {
-        "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-        "url": "https://aws.amazon.com/bedrock/agentcore/",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-22T23:26:22.000Z",
-        "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock Agen"
-      },
-      {
-        "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-        "url": "https://niceonesa.com/",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-22T23:03:22.000Z",
-        "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and A"
-      },
-      {
-        "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-        "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html",
-        "source": "AWS Machine Learning Blog",
-        "publishedAt": "2026-12-22T22:45:37.000Z",
-        "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, sema"
       }
     ]
   }
