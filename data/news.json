@@ -1,6 +1,69 @@
 {
-  "updatedAt": "2026-12-31T03:14:57.511Z",
+  "updatedAt": "2027-01-01T03:24:27.495Z",
   "items": [
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+    },
+    {
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "url": "https://aws.amazon.com/ebs/",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-31T17:56:15.000Z",
+      "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises s"
+    },
+    {
+      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+      "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-31T13:59:56.000Z",
+      "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" Afte"
+    },
+    {
+      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-31T13:31:12.000Z",
+      "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological"
+    },
+    {
+      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-31T12:33:29.000Z",
+      "summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are"
+    },
+    {
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Or"
+    },
+    {
+      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-31T11:07:55.000Z",
+      "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into "
+    },
+    {
+      "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+      "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-31T09:55:57.000Z",
+      "summary": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptog"
+    },
     {
       "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
       "url": "https://aws.amazon.com/sagemaker/ai/hyperpod/",
@@ -93,13 +156,6 @@
       "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security"
     },
     {
-      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-30T11:21:33.000Z",
-      "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says"
-    },
-    {
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "source": "The Verge AI",
@@ -107,25 +163,18 @@
       "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email s"
     },
     {
-      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-30T10:08:23.000Z",
-      "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal"
-    },
-    {
-      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-30T09:41:34.000Z",
-      "summary": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI "
-    },
-    {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-30T00:02:26.000Z",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": ""
     },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -147,13 +196,6 @@
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-29T20:15:00.000Z",
       "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business "
-    },
-    {
-      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-29T19:06:07.000Z",
-      "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabyt"
     },
     {
       "title": "Reuse Layer: What compounds when AI engineers leave the room",
@@ -196,13 +238,6 @@
       "source": "Google AI Blog",
       "publishedAt": "2026-12-29T15:00:00.000Z",
       "summary": "Here are Google’s latest AI updates from December 2026"
-    },
-    {
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-29T14:02:07.000Z",
-      "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to C"
     },
     {
       "title": "PlayStation has been training AI on your personal data for months",
@@ -280,13 +315,6 @@
       "source": "Google AI Blog",
       "publishedAt": "2026-12-28T16:00:00.000Z",
       "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
-    },
-    {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-28T15:13:10.000Z",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earl"
     },
     {
       "title": "2026 was the year that AI changed security forever",
@@ -380,13 +408,6 @@
       "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natur"
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-23T22:19:38.000Z",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
-    },
-    {
       "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
       "url": "https://www.linkedin.com/groups/37060054/",
       "source": "AWS Machine Learning Blog",
@@ -394,32 +415,11 @@
       "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a perso"
     },
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-23T18:51:10.000Z",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two ne"
-    },
-    {
       "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
       "url": "https://aws.amazon.com/quick/",
       "source": "AWS Machine Learning Blog",
       "publishedAt": "2026-12-23T16:21:50.000Z",
       "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a f"
-    },
-    {
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI News",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
-    },
-    {
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI News",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     }
   ]
 }
